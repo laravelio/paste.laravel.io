@@ -17,7 +17,7 @@
 
 # Laravel.io Pastebin
 
-This is the repository for [the Laravel.io pastebin](https://paste.laravel.io). The code is entirely open source and licensed under [the MIT license](license.md). We welcome your contributions but we encourage you to read the [the contributing guide](CONTRIBUTING.md) before creating an issue or sending in a pull request. Read the installation guide below to get started with setting up the app on your machine.
+This is the repository for [the Laravel.io pastebin](https://paste.laravel.io). The code is entirely open source and licensed under [the MIT license](LICENSE.md). We welcome your contributions but we encourage you to read the [the contributing guide](CONTRIBUTING.md) before creating an issue or sending in a pull request. Read the installation guide below to get started with setting up the app on your machine.
 
 ## Requirements
 
@@ -61,7 +61,7 @@ The Laravel.io pastebin is currently maintained by [Dries Vints](https://github.
 
 ## Contributing
 
-Please see [the contributing guide](contributing.md) for details.
+Please see [the contributing guide](CONTRIBUTING.md) for details.
 
 ## Code of Conduct
 
@@ -73,4 +73,4 @@ Please review [our security policy](.github/SECURITY.md) on how to report securi
 
 ## License
 
-The MIT License. Please see [the license file](license.md) for more information.
+The MIT License. Please see [the license file](LICENSE.md) for more information.
